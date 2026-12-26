@@ -117,4 +117,4 @@ I'm open to research collaborations, internship opportunities and open-source pr
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javierpramos6@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/javierpramos6)
 
-📍 Cáceres, Spain · Open to remote opportunitiesker, Nextflow
+📍 Cáceres, Spain · Open to remote opportunities
