@@ -1,18 +1,20 @@
-# Hi, I'm Javier Paredes Ramos 👋
+Hi, I'm Javier Paredes Ramos 👋
+Biochemist | MSc Bioinformatics & Biostatistics Student
+Biochemistry graduate transitioning into computational biology and artificial intelligence, with a particular interest in machine learning for drug discovery and biomedical research.
 
-### MSc Student in Bioinformatics & Computational Biology
-
-Computational biology graduate student focused on statistical data analysis, genomics, and reproducible pipeline development.
-
----
-
-### 🛠️ Technical Skills
-
-- **Programming & Scripting:** Python, R, Bash
-- **Environments & Tools:** Linux (WSL), Git / GitHub, Conda / Mamba, VS Code
-- **Focus Areas:** Statistical Data Analysis, Computational Genomics, Reproducible Workflows
-
----
+Currently developing my skills in statistical modeling, Python programming and reproducible computational workflows.
+🔬 Research interests
+- AI-driven drug discovery
+- Cheminformatics
+- Molecular machine learning
+- Computational biology
+- Biomedical data science
+🛠️ Technical skills
+- Programming: R, Python, Bash
+- Data analysis: Statistical modeling, R Markdown
+- Tools: Git, Linux, Conda, Docker, Nextflow
+📂 Featured projects
+- Statistical Modeling of AMH Levels in PCOS
 
 ### 📬 Get in Touch
 
